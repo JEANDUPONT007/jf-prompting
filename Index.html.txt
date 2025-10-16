@@ -1,0 +1,88 @@
+
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>JF Prompting — Prompts expertos en IA</title>
+  <meta name="description" content="Prompts personalizados por un experto en IA y Ciencia Informática. Resultados precisos para cualquier tema o sector.">
+  <style>
+    :root { --bg:#0b0f19; --card:#121829; --muted:#94a3b8; --text:#e2e8f0; --accent:#ffffff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial,sans-serif;
+           background:linear-gradient(180deg,#0b0f19 0%,#0e1424 100%); color:var(--text); }
+    .wrap { max-width:980px; margin:0 auto; padding:40px 20px; }
+    .hero { display:flex; flex-direction:column; gap:18px; align-items:flex-start; padding:56px 24px; 
+            background:radial-gradient(1200px 600px at 10% -10%, #1b2440 0%, transparent 60%); border-radius:18px; }
+    h1 { font-size: clamp(28px, 6vw, 48px); line-height:1.1; margin:0; }
+    .sub { max-width:720px; color:var(--muted); font-size:clamp(16px,2.5vw,18px); }
+    .cta { display:inline-flex; align-items:center; gap:10px; padding:14px 18px; border-radius:12px; 
+           background:var(--accent); color:#0b0f19; text-decoration:none; font-weight:800; }
+    .cta:hover { opacity:.9; }
+    .row { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:36px; }
+    .card { background:var(--card); border:1px solid #1f2a44; border-radius:14px; padding:18px; }
+    .kicker { text-transform:uppercase; letter-spacing:.08em; font-size:12px; color:#94a3b8; }
+    .footer { margin-top:48px; color:#64748b; font-size:14px; }
+    @media (max-width:820px){ .row{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="kicker">JF Prompting</div>
+      <h1>Prompts personalizados por un experto en IA y Ciencia Informática</h1>
+      <p class="sub">Convierte cualquier idea en instrucciones claras y accionables para ChatGPT, Claude, Gemini, Midjourney y más. 
+      Estructuras R-T-F (Rol-Tarea-Formato) y estrategias de prompting que elevan la calidad de tus resultados de inmediato.</p>
+
+      <!-- Botón WhatsApp personalizado -->
+      <a class="cta" 
+         href="https://wa.me/34679452807?text=Hola,%20quiero%20crear%20un%20prompt%20personalizado%20con%20JF%20Prompting." 
+         target="_blank" 
+         rel="noopener">
+         🚀 Crear mi prompt ahora
+      </a>
+    </section>
+
+    <div class="row">
+      <div class="card">
+        <h3>Precisión y claridad</h3>
+        <p>Prompts diseñados con contexto, restricciones y formato de salida para respuestas de alto rendimiento.</p>
+      </div>
+      <div class="card">
+        <h3>Para cualquier tema</h3>
+        <p>Negocios, marketing, legal, educación, salud, tecnología, diseño, investigación y más.</p>
+      </div>
+      <div class="card">
+        <h3>Listo para copiar y usar</h3>
+        <p>Entregables en Markdown, HTML o texto plano. Integrables en flujos con ChatGPT, Claude o APIs.</p>
+      </div>
+    </div>
+
+    <div class="row" style="margin-top:16px;">
+      <div class="card">
+        <h4>Qué recibes</h4>
+        <ul>
+          <li>Prompt principal (Rol-Tarea-Formato)</li>
+          <li>Variantes por tono y objetivo</li>
+          <li>Indicaciones de contexto y ejemplos</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Cómo funciona</h4>
+        <ol>
+          <li>Me cuentas tu objetivo y contexto</li>
+          <li>Diseño del prompt y validación rápida</li>
+          <li>Entrega final + recomendaciones</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h4>Empieza ahora</h4>
+        <p>Haz clic en el botón “Crear mi prompt” y envía tu idea. Respondo con una propuesta optimizada lista para usar.</p>
+      </div>
+    </div>
+
+    <p class="footer">© JF Prompting — Ingeniería de Prompts e Inteligencia Artificial</p>
+  </div>
+</body>
+</html>
